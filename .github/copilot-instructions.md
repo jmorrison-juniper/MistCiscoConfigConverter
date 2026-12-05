@@ -32,7 +32,7 @@ python -m pip install -r requirements.txt
 | - | - | - |
 | Offline and documentation tests | `python -m unittest discover -s tests -v` | All tests pass |
 | STE documents | `ste-linter --config .ste-linter.toml --min-score 80 README.md docs/*.md AGENTS.md .github/copilot-instructions.md` | Each file scores 80 or higher |
-| Canonical instruction check | `agent-instructions-check --commit da02d4c6a2163d1882f2ad25fce80b8ba38304d1` | `AGENTS.md` matches the canonical file |
+| Canonical instruction check | `agent-instructions-check --commit 00ba0e51abd0d4b1f374205fe6bdbf3fa1e32c54` | `AGENTS.md` matches the canonical file |
 
 This repository defines no formatter, type checker, or Python lint command.
 
@@ -135,7 +135,7 @@ Monday, and on a manual request. It reads `.github/codeql/codeql-config.yml`.
 A later run does not cancel a `main` run. The owner adds the `CodeQL` and
 `codeql / Analyze (python)` checks to the required checks after the first
 successful `main` run. Each misthelper-devtools workflow pin names the
-v0.6.2 commit `da02d4c6a2163d1882f2ad25fce80b8ba38304d1`.
+v0.6.5 commit `00ba0e51abd0d4b1f374205fe6bdbf3fa1e32c54`.
 
 ## Key files
 
