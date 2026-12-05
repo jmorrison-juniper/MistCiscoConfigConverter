@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]  # Find the repository root from this file.
 WORKFLOWS = ROOT / ".github" / "workflows"  # Find the workflow folder of the repository.
-DEVTOOLS_PIN = "da02d4c6a2163d1882f2ad25fce80b8ba38304d1 # v0.6.2"  # Name the approved shared release.
+DEVTOOLS_PIN = "00ba0e51abd0d4b1f374205fe6bdbf3fa1e32c54 # v0.6.5"  # Name the approved shared release.
 
 
 class WorkflowContractTests(unittest.TestCase):
@@ -46,7 +46,7 @@ class WorkflowContractTests(unittest.TestCase):
         self.assertIn("github.ref == 'refs/heads/main' && github.run_id", content)  # Give each main run its own group.
         self.assertIn("cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}", content)  # Never cancel on main.
 
-    def test_every_devtools_pin_names_release_0_6_2(self) -> None:
+    def test_every_devtools_pin_names_release_0_6_5(self) -> None:
         """Require each shared workflow call to pin the approved release commit."""
         pins = []  # Collect each misthelper-devtools call line.
         for workflow in sorted(WORKFLOWS.glob("*.yml")):
